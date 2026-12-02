@@ -3,6 +3,16 @@ import { Check, Heart, Sparkles, ShieldCheck, Waves } from "lucide-react";
 import { STRIPE_LINKS, paymentsReady } from "@/lib/payments";
 
 export const Route = createFileRoute("/support")({
+  head: () => ({
+    meta: [
+      { title: "Support Still Waters — keep the verses flowing" },
+      {
+        name: "description",
+        content:
+          "Still Waters is free and ad-free. Become a supporter for $1.99/mo and keep a quiet KJV verse app alive.",
+      },
+    ],
+  }),
   component: SupportPage,
 });
 
