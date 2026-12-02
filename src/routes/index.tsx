@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Bell, Bookmark, Download, Search, Share2, Shuffle } from "lucide-react";
 
@@ -171,13 +171,19 @@ function StillWaters() {
           </IconButton>
         </div>
 
-        <footer className="mt-6 flex justify-center">
+        <footer className="mt-6 flex items-center justify-center gap-6">
           <button
             onClick={() => setPanel("favorites")}
             className="text-[11px] tracking-[0.2em] text-foreground/55 uppercase transition-colors hover:text-foreground"
           >
             Favorites ({favorites.length})
           </button>
+          <Link
+            to="/support"
+            className="text-[11px] tracking-[0.2em] text-foreground/55 uppercase transition-colors hover:text-foreground"
+          >
+            Support
+          </Link>
         </footer>
       </div>
 
